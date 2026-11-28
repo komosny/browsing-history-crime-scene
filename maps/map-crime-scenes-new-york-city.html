@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f87b36d6c980e60855ef05f742c2ad50 {
+                    position: relative;
+                    width: 600.0px;
+                    height: 600.0px;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f87b36d6c980e60855ef05f742c2ad50" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f87b36d6c980e60855ef05f742c2ad50 = L.map(
+                "map_f87b36d6c980e60855ef05f742c2ad50",
+                {
+                    center: [40.724094678371, -73.9682006835935],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_797353e5e0e9e0a8354d62b5a2c83d4d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_797353e5e0e9e0a8354d62b5a2c83d4d.addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d3f81c3d028e05eef31ed95e030c44ec = L.polygon(
+                [[40.626461063673, -74.02587890625], [40.630630083991, -74.02587890625], [40.630630083991, -74.020385742187], [40.626461063673, -74.020385742187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0a89ac9dd3df3bdcdc1466169b15b126 = L.polygon(
+                [[40.805493843894, -73.954467773437], [40.809651667488, -73.954467773437], [40.809651667488, -73.948974609375], [40.805493843894, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a46dddd28c16ffa997a3285c726f324a = L.polygon(
+                [[40.697299008636, -73.976440429687], [40.701463603604, -73.976440429687], [40.701463603604, -73.970947265625], [40.697299008636, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9b905781d8258d8a9e3dfa56c3793d01 = L.polygon(
+                [[40.647303562522, -73.9599609375], [40.65147128144, -73.9599609375], [40.65147128144, -73.954467773437], [40.647303562522, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_82096976355b511973c310ffebb4a219 = L.polygon(
+                [[40.672305971453, -73.987426757812], [40.6764721285, -73.987426757812], [40.6764721285, -73.98193359375], [40.672305971453, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_eefdd6a2debe8d63cf996c419dea10d3 = L.polygon(
+                [[40.647303562522, -74.020385742187], [40.65147128144, -74.020385742187], [40.65147128144, -74.014892578125], [40.647303562522, -74.014892578125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_29c3b4c8963338fbf3ca0653d1a604d4 = L.polygon(
+                [[40.751418432997, -74.058837890625], [40.755579642755, -74.058837890625], [40.755579642755, -74.053344726562], [40.751418432997, -74.053344726562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b95a09bbcfd72768b7b4cd29e5aa1548 = L.polygon(
+                [[40.580584664127, -73.943481445312], [40.584756547012, -73.943481445312], [40.584756547012, -73.93798828125], [40.580584664127, -73.93798828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_526b5fd5c804e01e8b7225f0f014b841 = L.polygon(
+                [[40.838749137964, -73.707275390625], [40.842904877296, -73.707275390625], [40.842904877296, -73.701782226562], [40.838749137964, -73.701782226562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e9def15e5ba72045a2522b4860170557 = L.polygon(
+                [[40.655638740061, -73.9599609375], [40.659805938378, -73.9599609375], [40.659805938378, -73.954467773437], [40.655638740061, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d1879267c5d1bf8cf64d5c2b71c6de76 = L.polygon(
+                [[40.693134153308, -73.987426757812], [40.697299008636, -73.987426757812], [40.697299008636, -73.98193359375], [40.693134153308, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_5d5952237b7258086a81f8212c30dcf8 = L.polygon(
+                [[40.822123575169, -73.948974609375], [40.826280356677, -73.948974609375], [40.826280356677, -73.943481445312], [40.822123575169, -73.943481445312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_590e3976ffdb207b054796d7ddb8e056 = L.polygon(
+                [[40.688969037624, -73.833618164062], [40.693134153308, -73.833618164062], [40.693134153308, -73.828125], [40.688969037624, -73.828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f88459ca48393b06da26272346540fd6 = L.polygon(
+                [[40.730608477796, -74.20166015625], [40.734770989672, -74.20166015625], [40.734770989672, -74.196166992187], [40.730608477796, -74.196166992187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e86941a4c4564e28ce662f1d5387c577 = L.polygon(
+                [[40.759740592073, -73.98193359375], [40.763901280945, -73.98193359375], [40.763901280945, -73.976440429687], [40.759740592073, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_51cd3de14e1034661ebf4289079599fd = L.polygon(
+                [[40.817966533131, -73.910522460937], [40.822123575169, -73.910522460937], [40.822123575169, -73.905029296875], [40.817966533131, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_418c061155df84664b5db17df00f779a = L.polygon(
+                [[40.743095232181, -73.9599609375], [40.747256962804, -73.9599609375], [40.747256962804, -73.954467773437], [40.743095232181, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a58f40932d0229451515a8315e3554a7 = L.polygon(
+                [[40.672305971453, -73.976440429687], [40.6764721285, -73.976440429687], [40.6764721285, -73.970947265625], [40.672305971453, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_983b36f2110222e3d0cc04cee3f03e1a = L.polygon(
+                [[40.859525228993, -73.844604492187], [40.863679665481, -73.844604492187], [40.863679665481, -73.839111328125], [40.859525228993, -73.839111328125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_fb5650f3368ad30b80af409452f43f13 = L.polygon(
+                [[40.638967343817, -73.965454101562], [40.643135583312, -73.965454101562], [40.643135583312, -73.9599609375], [40.638967343817, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_dab86e66d0c2cb905d452d0b4351e48c = L.polygon(
+                [[40.751418432997, -73.976440429687], [40.755579642755, -73.976440429687], [40.755579642755, -73.970947265625], [40.751418432997, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_98a7e33a8e1b7dd4ce8e6989eb5676de = L.polygon(
+                [[40.709792012434, -73.899536132812], [40.713955826286, -73.899536132812], [40.713955826286, -73.89404296875], [40.709792012434, -73.89404296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_42e7b8ab7c0ededb843231bada16155b = L.polygon(
+                [[40.618122242255, -73.9599609375], [40.622291783092, -73.9599609375], [40.622291783092, -73.954467773437], [40.618122242255, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_954288d84d3e160ea5e7b5e506b60d89 = L.polygon(
+                [[40.743095232181, -73.916015625], [40.747256962804, -73.916015625], [40.747256962804, -73.910522460937], [40.743095232181, -73.910522460937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_20ca296828b549ddc9e30953fa6b45f0 = L.polygon(
+                [[40.743095232181, -74.00390625], [40.747256962804, -74.00390625], [40.747256962804, -73.998413085937], [40.743095232181, -73.998413085937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_58b2f1e26a9799c339e1c0ab80ea5d5e = L.polygon(
+                [[40.705627938205, -73.927001953125], [40.709792012434, -73.927001953125], [40.709792012434, -73.921508789062], [40.705627938205, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9af184d1cf9bca910ae1272eec077ea4 = L.polygon(
+                [[40.663972876386, -73.98193359375], [40.66813955408, -73.98193359375], [40.66813955408, -73.976440429687], [40.663972876386, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_60499145f0da4d483eaf4a7b25606d76 = L.polygon(
+                [[40.634798844041, -73.745727539062], [40.638967343817, -73.745727539062], [40.638967343817, -73.740234375], [40.634798844041, -73.740234375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_09203cd8f85fc57f248f4ae52593b703 = L.polygon(
+                [[40.909361267023, -73.998413085937], [40.913512576127, -73.998413085937], [40.913512576127, -73.992919921875], [40.909361267023, -73.992919921875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b643711889d16a3fb4f6d9e291906991 = L.polygon(
+                [[40.751418432997, -73.927001953125], [40.755579642755, -73.927001953125], [40.755579642755, -73.921508789062], [40.751418432997, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_2ca1bad30431601859a2c890bffbacb5 = L.polygon(
+                [[40.801335759792, -73.970947265625], [40.805493843894, -73.970947265625], [40.805493843894, -73.965454101562], [40.801335759792, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_dc414888ec2cf67a6c13f7e939967649 = L.polygon(
+                [[40.847060356071, -73.970947265625], [40.851215574282, -73.970947265625], [40.851215574282, -73.965454101562], [40.847060356071, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_692ccafbf4559fb5f1b2810b0402f0fa = L.polygon(
+                [[40.763901280945, -73.992919921875], [40.768061709366, -73.992919921875], [40.768061709366, -73.987426757812], [40.763901280945, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_508d9ac237565bf5e11c04fb2001e7bf = L.polygon(
+                [[40.630630083991, -74.020385742187], [40.634798844041, -74.020385742187], [40.634798844041, -74.014892578125], [40.630630083991, -74.014892578125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_11019f86ad6e327421cbc13df586edde = L.polygon(
+                [[40.884447939035, -73.910522460937], [40.88860081193, -73.910522460937], [40.88860081193, -73.905029296875], [40.884447939035, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_62c6f0073b9c68cbf083d1932552d9a8 = L.polygon(
+                [[40.643135583312, -73.992919921875], [40.647303562522, -73.992919921875], [40.647303562522, -73.987426757812], [40.643135583312, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7125d13e01abdf9998988a45d47a1413 = L.polygon(
+                [[40.66813955408, -73.976440429687], [40.672305971453, -73.976440429687], [40.672305971453, -73.970947265625], [40.66813955408, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9c4e68c94b49856688baffcc4dc85374 = L.polygon(
+                [[40.772221877329, -73.987426757812], [40.776381784828, -73.987426757812], [40.776381784828, -73.98193359375], [40.772221877329, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_cadce148123b01fab928ed481af24d53 = L.polygon(
+                [[40.751418432997, -73.970947265625], [40.755579642755, -73.970947265625], [40.755579642755, -73.965454101562], [40.751418432997, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e5206447b147a2d2273b626da9e6bc95 = L.polygon(
+                [[40.743095232181, -73.954467773437], [40.747256962804, -73.954467773437], [40.747256962804, -73.948974609375], [40.743095232181, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_27c511899f59c20c5159c9301ed0fc6b = L.polygon(
+                [[40.709792012434, -74.014892578125], [40.713955826286, -74.014892578125], [40.713955826286, -74.009399414062], [40.709792012434, -74.009399414062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_1d2fee8852239236d0c29ca2e58d5177 = L.polygon(
+                [[40.609782379832, -74.15771484375], [40.613952441166, -74.15771484375], [40.613952441166, -74.152221679687], [40.609782379832, -74.152221679687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9c5d50737ddd187a45ed035ce0ba680f = L.polygon(
+                [[40.726445705514, -73.80615234375], [40.730608477796, -73.80615234375], [40.730608477796, -73.800659179687], [40.726445705514, -73.800659179687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_bb6d9fab3ae4d997d283a45fc3e44077 = L.polygon(
+                [[40.722282672831, -74.080810546875], [40.726445705514, -74.080810546875], [40.726445705514, -74.075317382812], [40.722282672831, -74.075317382812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b58346764e26309fc0ed8242f1123f7e = L.polygon(
+                [[40.659805938378, -73.707275390625], [40.663972876386, -73.707275390625], [40.663972876386, -73.701782226562], [40.659805938378, -73.701782226562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_477736103f810c6584fa7a0279b86555 = L.polygon(
+                [[40.768061709366, -73.992919921875], [40.772221877329, -73.992919921875], [40.772221877329, -73.987426757812], [40.768061709366, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_442548ffeca457a114e0c7c307ac92b8 = L.polygon(
+                [[40.6764721285, -73.954467773437], [40.680638025214, -73.954467773437], [40.680638025214, -73.948974609375], [40.6764721285, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_cd0a49dc446f9d1b58bc73fe95712fae = L.polygon(
+                [[40.738933241136, -73.921508789062], [40.743095232181, -73.921508789062], [40.743095232181, -73.916015625], [40.738933241136, -73.916015625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_bf72e2d173f928a3de2904c27085a80c = L.polygon(
+                [[40.580584664127, -73.93798828125], [40.584756547012, -73.93798828125], [40.584756547012, -73.932495117187], [40.580584664127, -73.932495117187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_6978775fc386dce4f538bfac43eea1d4 = L.polygon(
+                [[40.768061709366, -73.927001953125], [40.772221877329, -73.927001953125], [40.772221877329, -73.921508789062], [40.768061709366, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_aa3659dfeb9be07dd7e9c8f99e00ca46 = L.polygon(
+                [[40.768061709366, -73.98193359375], [40.772221877329, -73.98193359375], [40.772221877329, -73.976440429687], [40.768061709366, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_be4e158eeab7409bde181a719a824b20 = L.polygon(
+                [[40.718119379753, -73.910522460937], [40.722282672831, -73.910522460937], [40.722282672831, -73.905029296875], [40.718119379753, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_1c42033cf5a5509ea4a303b898550cd3 = L.polygon(
+                [[40.805493843894, -74.196166992187], [40.809651667488, -74.196166992187], [40.809651667488, -74.190673828125], [40.805493843894, -74.190673828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_253597ec4cb5b4377a4331f00394b171 = L.polygon(
+                [[40.718119379753, -73.85009765625], [40.722282672831, -73.85009765625], [40.722282672831, -73.844604492187], [40.718119379753, -73.844604492187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a94ab4e35ed44159f94154550ae91cd5 = L.polygon(
+                [[40.618122242255, -73.729248046875], [40.622291783092, -73.729248046875], [40.622291783092, -73.723754882812], [40.618122242255, -73.723754882812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7e8f3129281139c8e46e07833fce5ea4 = L.polygon(
+                [[40.830436877649, -73.943481445312], [40.83459313808, -73.943481445312], [40.83459313808, -73.93798828125], [40.830436877649, -73.93798828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_3f2c05c354fed37194c215bf9503dba9 = L.polygon(
+                [[40.755579642755, -73.987426757812], [40.759740592073, -73.987426757812], [40.759740592073, -73.98193359375], [40.755579642755, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_1a7a4c94ccc5e0aa8fae654a00b70075 = L.polygon(
+                [[40.647303562522, -73.970947265625], [40.65147128144, -73.970947265625], [40.65147128144, -73.965454101562], [40.647303562522, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_4f9643a1e6a8b7ff18785294af6cbcf5 = L.polygon(
+                [[40.730608477796, -73.98193359375], [40.734770989672, -73.98193359375], [40.734770989672, -73.976440429687], [40.730608477796, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_ebfd18cfa569037deaa887c08405ce7c = L.polygon(
+                [[40.709792012434, -73.965454101562], [40.713955826286, -73.965454101562], [40.713955826286, -73.9599609375], [40.709792012434, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d62c3e398c38eaaa1eade63fc92469dc = L.polygon(
+                [[40.655638740061, -73.976440429687], [40.659805938378, -73.976440429687], [40.659805938378, -73.970947265625], [40.655638740061, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_87ac49755a47e110937044426913ba7d = L.polygon(
+                [[40.738933241136, -73.916015625], [40.743095232181, -73.916015625], [40.743095232181, -73.910522460937], [40.738933241136, -73.910522460937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_634edff2e812a95b6a9dba25a6e7bde8 = L.polygon(
+                [[40.6764721285, -73.970947265625], [40.680638025214, -73.970947265625], [40.680638025214, -73.965454101562], [40.6764721285, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_eade52c779952d85435bdcfeeeaa35ca = L.polygon(
+                [[40.693134153308, -73.751220703125], [40.697299008636, -73.751220703125], [40.697299008636, -73.745727539062], [40.693134153308, -73.745727539062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e05ff59c2f4dfa21b4c1ec0f78d3cc15 = L.polygon(
+                [[40.684803661591, -73.98193359375], [40.688969037624, -73.98193359375], [40.688969037624, -73.976440429687], [40.684803661591, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7808326147d489a66f8e858b34a5e449 = L.polygon(
+                [[40.826280356677, -73.927001953125], [40.830436877649, -73.927001953125], [40.830436877649, -73.921508789062], [40.826280356677, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_cc87be2cbe81c3625cc61da8c7e85306 = L.polygon(
+                [[40.776381784828, -74.014892578125], [40.78054143186, -74.014892578125], [40.78054143186, -74.009399414062], [40.776381784828, -74.009399414062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f4116ba5faef574ecce51a6213ffd9e4 = L.polygon(
+                [[40.722282672831, -73.987426757812], [40.726445705514, -73.987426757812], [40.726445705514, -73.98193359375], [40.722282672831, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_2a9995b28b8217ef92591937205c17e6 = L.polygon(
+                [[40.88860081193, -74.218139648437], [40.892753424206, -74.218139648437], [40.892753424206, -74.212646484375], [40.88860081193, -74.212646484375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f7704f2a0d774249b559649e18fa7255 = L.polygon(
+                [[40.755579642755, -73.828125], [40.759740592073, -73.828125], [40.759740592073, -73.822631835937], [40.755579642755, -73.822631835937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a5945fc6f11b210bf80b2016f269e344 = L.polygon(
+                [[40.693134153308, -73.992919921875], [40.697299008636, -73.992919921875], [40.697299008636, -73.987426757812], [40.693134153308, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_2ba771f55bc1340110a640d4369c08fb = L.polygon(
+                [[40.734770989672, -74.174194335937], [40.738933241136, -74.174194335937], [40.738933241136, -74.168701171875], [40.734770989672, -74.168701171875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_63d6762296d0090a9afc38a397a6b8f7 = L.polygon(
+                [[40.588928169693, -73.987426757812], [40.593099532164, -73.987426757812], [40.593099532164, -73.98193359375], [40.588928169693, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a34fac0a177f8ee73a0b1e0d4e432e79 = L.polygon(
+                [[40.722282672831, -73.905029296875], [40.726445705514, -73.905029296875], [40.726445705514, -73.899536132812], [40.722282672831, -73.899536132812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_c2f55faa88051795e30503e3a34c7c24 = L.polygon(
+                [[40.759740592073, -73.916015625], [40.763901280945, -73.916015625], [40.763901280945, -73.910522460937], [40.759740592073, -73.910522460937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_cafc8511a7cc1c9656e54cd8072e694f = L.polygon(
+                [[40.6764721285, -73.965454101562], [40.680638025214, -73.965454101562], [40.680638025214, -73.9599609375], [40.6764721285, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0e9a527c219cda36e00f49c79e057ffa = L.polygon(
+                [[40.747256962804, -73.970947265625], [40.751418432997, -73.970947265625], [40.751418432997, -73.965454101562], [40.747256962804, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_2abc959201d5b4ce40c872ed8fd350e8 = L.polygon(
+                [[40.643135583312, -74.02587890625], [40.647303562522, -74.02587890625], [40.647303562522, -74.020385742187], [40.643135583312, -74.020385742187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_fd670033b4c4d6edbcbd13651a745a8e = L.polygon(
+                [[40.680638025214, -74.00390625], [40.684803661591, -74.00390625], [40.684803661591, -73.998413085937], [40.680638025214, -73.998413085937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_40cb59ec6c5bef3f21419aa329043ffb = L.polygon(
+                [[40.763901280945, -73.773193359375], [40.768061709366, -73.773193359375], [40.768061709366, -73.767700195312], [40.763901280945, -73.767700195312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d0596034574de2fb2c9f391a9854f219 = L.polygon(
+                [[40.788859944494, -73.98193359375], [40.793018810086, -73.98193359375], [40.793018810086, -73.976440429687], [40.788859944494, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_113705fc9ddcb16f45aeeb0a2e4fa54f = L.polygon(
+                [[40.60561205826, -74.124755859375], [40.609782379832, -74.124755859375], [40.609782379832, -74.119262695312], [40.60561205826, -74.119262695312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f3c353f784261814ca803a9ffa6bf467 = L.polygon(
+                [[40.688969037624, -73.866577148437], [40.693134153308, -73.866577148437], [40.693134153308, -73.861083984375], [40.688969037624, -73.861083984375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_dc67e241ef3855d4d16b840cebbfe6cf = L.polygon(
+                [[40.772221877329, -73.948974609375], [40.776381784828, -73.948974609375], [40.776381784828, -73.943481445312], [40.772221877329, -73.943481445312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_94bde8f65f4225751f5bd1a406cb30a3 = L.polygon(
+                [[40.759740592073, -73.833618164062], [40.763901280945, -73.833618164062], [40.763901280945, -73.828125], [40.759740592073, -73.828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_4f1c68e75c4d80d82a13273f9903b3cd = L.polygon(
+                [[40.709792012434, -73.910522460937], [40.713955826286, -73.910522460937], [40.713955826286, -73.905029296875], [40.709792012434, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_8fff5c5d61a6144da01aca2720c65fca = L.polygon(
+                [[40.697299008636, -73.89404296875], [40.701463603604, -73.89404296875], [40.701463603604, -73.888549804687], [40.697299008636, -73.888549804687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_21809718432240804d7c193fb193aaff = L.polygon(
+                [[40.755579642755, -73.927001953125], [40.759740592073, -73.927001953125], [40.759740592073, -73.921508789062], [40.755579642755, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_49eb761f91c044ad6f44d0a18c1b305c = L.polygon(
+                [[40.647303562522, -74.014892578125], [40.65147128144, -74.014892578125], [40.65147128144, -74.009399414062], [40.647303562522, -74.009399414062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_21d438aa1ac1a6687d479e4892bdb983 = L.polygon(
+                [[40.580584664127, -73.833618164062], [40.584756547012, -73.833618164062], [40.584756547012, -73.828125], [40.580584664127, -73.828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_1b90d2e6b9c6e8483301ff716e71cff4 = L.polygon(
+                [[40.751418432997, -73.839111328125], [40.755579642755, -73.839111328125], [40.755579642755, -73.833618164062], [40.751418432997, -73.833618164062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b604317cab8d49bd06edbfea54a3d0f9 = L.polygon(
+                [[40.705627938205, -73.905029296875], [40.709792012434, -73.905029296875], [40.709792012434, -73.899536132812], [40.705627938205, -73.899536132812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b010180398331e08d5d1973cd5f63467 = L.polygon(
+                [[40.659805938378, -74.00390625], [40.663972876386, -74.00390625], [40.663972876386, -73.998413085937], [40.659805938378, -73.998413085937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_11626ce80f1d10946b5883add9aa4bd5 = L.polygon(
+                [[40.663972876386, -73.9599609375], [40.66813955408, -73.9599609375], [40.66813955408, -73.954467773437], [40.663972876386, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_78003a47c2138987c9a628cb64d2c97c = L.polygon(
+                [[40.730608477796, -74.009399414062], [40.734770989672, -74.009399414062], [40.734770989672, -74.00390625], [40.730608477796, -74.00390625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_aa5b8c22511e048fe48e0cfe4ed9bceb = L.polygon(
+                [[40.593099532164, -73.998413085937], [40.59727063442, -73.998413085937], [40.59727063442, -73.992919921875], [40.593099532164, -73.992919921875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_8fa2d4db8bf3dfb57b2d13ef06cc0584 = L.polygon(
+                [[40.768061709366, -73.9599609375], [40.772221877329, -73.9599609375], [40.772221877329, -73.954467773437], [40.768061709366, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9717cad2906b07e70c8ef8c031ca08f7 = L.polygon(
+                [[40.738933241136, -74.042358398437], [40.743095232181, -74.042358398437], [40.743095232181, -74.036865234375], [40.738933241136, -74.036865234375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_aa81d38fac33f144f18cdedbb6537049 = L.polygon(
+                [[40.680638025214, -73.992919921875], [40.684803661591, -73.992919921875], [40.684803661591, -73.987426757812], [40.680638025214, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_2e63482be947fc4f88c3bfd0a6bce8d2 = L.polygon(
+                [[40.680638025214, -73.98193359375], [40.684803661591, -73.98193359375], [40.684803661591, -73.976440429687], [40.680638025214, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e1c66ae271edfe8f67443ae8ccc127c5 = L.polygon(
+                [[40.863679665481, -74.146728515625], [40.867833841384, -74.146728515625], [40.867833841384, -74.141235351562], [40.863679665481, -74.141235351562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7cd6f832a700a6319cf07910c87ada1d = L.polygon(
+                [[40.672305971453, -73.740234375], [40.6764721285, -73.740234375], [40.6764721285, -73.734741210937], [40.672305971453, -73.734741210937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_efb4a40aeca1b1e477200d4cc826951e = L.polygon(
+                [[40.718119379753, -73.817138671875], [40.722282672831, -73.817138671875], [40.722282672831, -73.811645507812], [40.718119379753, -73.811645507812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f46f4cf4c24eb9c193c4b3c59b0012ec = L.polygon(
+                [[40.718119379753, -73.998413085937], [40.722282672831, -73.998413085937], [40.722282672831, -73.992919921875], [40.718119379753, -73.992919921875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_dd7ab94a9d643294fc20ffafcd0cac22 = L.polygon(
+                [[40.688969037624, -73.976440429687], [40.693134153308, -73.976440429687], [40.693134153308, -73.970947265625], [40.688969037624, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_69a0bfa2ca96de4a6363bbb7c487b890 = L.polygon(
+                [[40.743095232181, -73.861083984375], [40.747256962804, -73.861083984375], [40.747256962804, -73.855590820312], [40.743095232181, -73.855590820312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d355859e69d119a33c6deed48fbb4665 = L.polygon(
+                [[40.772221877329, -73.943481445312], [40.776381784828, -73.943481445312], [40.776381784828, -73.93798828125], [40.772221877329, -73.93798828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_5f688a4d03ec583970dbfa97268c24ae = L.polygon(
+                [[40.859525228993, -73.916015625], [40.863679665481, -73.916015625], [40.863679665481, -73.910522460937], [40.859525228993, -73.910522460937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0ad58e30b2627b8876b2938dd30b36a1 = L.polygon(
+                [[40.826280356677, -73.855590820312], [40.830436877649, -73.855590820312], [40.830436877649, -73.85009765625], [40.826280356677, -73.85009765625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_4d82a6d8f88faa280012dab8b0a8b2b2 = L.polygon(
+                [[40.718119379753, -73.76220703125], [40.722282672831, -73.76220703125], [40.722282672831, -73.756713867187], [40.718119379753, -73.756713867187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_c5b32e1d9cfbd34ef4dd77d196444c2c = L.polygon(
+                [[40.659805938378, -73.98193359375], [40.663972876386, -73.98193359375], [40.663972876386, -73.976440429687], [40.659805938378, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_88ca5e8abcf0ea916e96411d5e125085 = L.polygon(
+                [[40.59727063442, -73.965454101562], [40.601441476453, -73.965454101562], [40.601441476453, -73.9599609375], [40.59727063442, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_1840a9931476500b86dde6ab264a21c6 = L.polygon(
+                [[40.718119379753, -73.992919921875], [40.722282672831, -73.992919921875], [40.722282672831, -73.987426757812], [40.718119379753, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9eda253c0f67c9d8f9e2cb932a125604 = L.polygon(
+                [[40.892753424206, -73.910522460937], [40.89690577586, -73.910522460937], [40.89690577586, -73.905029296875], [40.892753424206, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_5178275968bc1a674a8c5ed978a7eb2c = L.polygon(
+                [[40.759740592073, -73.976440429687], [40.763901280945, -73.976440429687], [40.763901280945, -73.970947265625], [40.759740592073, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f09cf8fbb4e7d0dcf67dd049e75334c3 = L.polygon(
+                [[40.643135583312, -73.970947265625], [40.647303562522, -73.970947265625], [40.647303562522, -73.965454101562], [40.643135583312, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_17b7be066c903165da15eb8d4431c7dd = L.polygon(
+                [[40.701463603604, -73.932495117187], [40.705627938205, -73.932495117187], [40.705627938205, -73.927001953125], [40.701463603604, -73.927001953125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b6a876b99955214326527919ccf0c58b = L.polygon(
+                [[40.809651667488, -73.9599609375], [40.813809230569, -73.9599609375], [40.813809230569, -73.954467773437], [40.809651667488, -73.954467773437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_15a476853a727467e2f2a951a6b6f336 = L.polygon(
+                [[40.797177415187, -74.20166015625], [40.801335759792, -74.20166015625], [40.801335759792, -74.196166992187], [40.797177415187, -74.196166992187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_057c42a7ab791496b037cc9a8e0d84fb = L.polygon(
+                [[40.722282672831, -73.85009765625], [40.726445705514, -73.85009765625], [40.726445705514, -73.844604492187], [40.722282672831, -73.844604492187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_eec639c48f78292c6c74003c61a9867b = L.polygon(
+                [[40.793018810086, -74.064331054687], [40.797177415187, -74.064331054687], [40.797177415187, -74.058837890625], [40.793018810086, -74.058837890625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_286cd20af115f3fbb5ad278ca082567b = L.polygon(
+                [[40.576412521044, -73.965454101562], [40.580584664127, -73.965454101562], [40.580584664127, -73.9599609375], [40.576412521044, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a40cde125444a1ab087bcf2d97218c90 = L.polygon(
+                [[40.66813955408, -73.954467773437], [40.672305971453, -73.954467773437], [40.672305971453, -73.948974609375], [40.66813955408, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d1663ad2497f48b87060a77802638cae = L.polygon(
+                [[40.701463603604, -73.905029296875], [40.705627938205, -73.905029296875], [40.705627938205, -73.899536132812], [40.701463603604, -73.899536132812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f5302f90dba6af1067bc2ed6b095dffa = L.polygon(
+                [[40.672305971453, -73.943481445312], [40.6764721285, -73.943481445312], [40.6764721285, -73.93798828125], [40.672305971453, -73.93798828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_42b8ee3a403a4a9da475ee98fb59fa7e = L.polygon(
+                [[40.763901280945, -73.970947265625], [40.768061709366, -73.970947265625], [40.768061709366, -73.965454101562], [40.763901280945, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_2bb934a6ed5c2e3443b0d87c3ebe3c00 = L.polygon(
+                [[40.534676780615, -74.240112304687], [40.538851525354, -74.240112304687], [40.538851525354, -74.234619140625], [40.534676780615, -74.234619140625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_991f33045bd8130516e68aa95a220a21 = L.polygon(
+                [[40.638967343817, -74.009399414062], [40.643135583312, -74.009399414062], [40.643135583312, -74.00390625], [40.638967343817, -74.00390625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_83fbbdc08454537ee596344502f4421e = L.polygon(
+                [[40.709792012434, -73.970947265625], [40.713955826286, -73.970947265625], [40.713955826286, -73.965454101562], [40.709792012434, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_c168de861c1eefd79ff0347b7e5c53a4 = L.polygon(
+                [[40.822123575169, -74.212646484375], [40.826280356677, -74.212646484375], [40.826280356677, -74.207153320312], [40.822123575169, -74.207153320312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e7016a41dc8d6d30c279adfb4562772d = L.polygon(
+                [[40.688969037624, -73.723754882812], [40.693134153308, -73.723754882812], [40.693134153308, -73.71826171875], [40.688969037624, -73.71826171875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_88757aeb339743f48ec4d431ac6dd6cb = L.polygon(
+                [[40.747256962804, -73.98193359375], [40.751418432997, -73.98193359375], [40.751418432997, -73.976440429687], [40.747256962804, -73.976440429687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0254193d5fe46f43c5d53308de3a0eb3 = L.polygon(
+                [[40.722282672831, -73.800659179687], [40.726445705514, -73.800659179687], [40.726445705514, -73.795166015625], [40.722282672831, -73.795166015625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0e39b0d39fe9362359e9d36cb38c31bb = L.polygon(
+                [[40.709792012434, -74.064331054687], [40.713955826286, -74.064331054687], [40.713955826286, -74.058837890625], [40.709792012434, -74.058837890625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7d150c8113913217b23e93a09647d7a7 = L.polygon(
+                [[40.618122242255, -73.992919921875], [40.622291783092, -73.992919921875], [40.622291783092, -73.987426757812], [40.618122242255, -73.987426757812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0f4b0b279cc959ebd09f9b586b320c70 = L.polygon(
+                [[40.755579642755, -73.80615234375], [40.759740592073, -73.80615234375], [40.759740592073, -73.800659179687], [40.755579642755, -73.800659179687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d867faa1116a18c5b01d95cc24c7ed62 = L.polygon(
+                [[40.722282672831, -73.8720703125], [40.726445705514, -73.8720703125], [40.726445705514, -73.866577148437], [40.722282672831, -73.866577148437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_4152e3da0047a5ede11182c634a58cbb = L.polygon(
+                [[40.747256962804, -73.976440429687], [40.751418432997, -73.976440429687], [40.751418432997, -73.970947265625], [40.747256962804, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d52bbfe78433db63da488bc7ef5c5d9d = L.polygon(
+                [[40.593099532164, -73.954467773437], [40.59727063442, -73.954467773437], [40.59727063442, -73.948974609375], [40.593099532164, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_5fed355b707ee3e68a503a5a6ebdbdd6 = L.polygon(
+                [[40.905209697273, -73.817138671875], [40.909361267023, -73.817138671875], [40.909361267023, -73.811645507812], [40.905209697273, -73.811645507812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_729f09eebc63395e72de80ada9ed86e4 = L.polygon(
+                [[40.630630083991, -73.998413085937], [40.634798844041, -73.998413085937], [40.634798844041, -73.992919921875], [40.630630083991, -73.992919921875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_3399df3bcf0fb9fa4a5e23b92750f5b3 = L.polygon(
+                [[40.688969037624, -73.970947265625], [40.693134153308, -73.970947265625], [40.693134153308, -73.965454101562], [40.688969037624, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_eadae4e06844403afb639d02d190e7a4 = L.polygon(
+                [[40.701463603604, -73.927001953125], [40.705627938205, -73.927001953125], [40.705627938205, -73.921508789062], [40.701463603604, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7b1d2f362cbf12d68d8c5f536ab886bd = L.polygon(
+                [[40.722282672831, -73.954467773437], [40.726445705514, -73.954467773437], [40.726445705514, -73.948974609375], [40.722282672831, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_ea1b4539cb80448a71c0a0219c730213 = L.polygon(
+                [[40.788859944494, -74.009399414062], [40.793018810086, -74.009399414062], [40.793018810086, -74.00390625], [40.788859944494, -74.00390625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_ea8e9ae9d2e78cf79fe9cbbab1fce08e = L.polygon(
+                [[40.867833841384, -73.89404296875], [40.871987756697, -73.89404296875], [40.871987756697, -73.888549804687], [40.867833841384, -73.888549804687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d7998e096c9a90e12bb15bc5e759261e = L.polygon(
+                [[40.755579642755, -73.970947265625], [40.759740592073, -73.970947265625], [40.759740592073, -73.965454101562], [40.755579642755, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_93ee72f3400980bdd0e128272a1efdd9 = L.polygon(
+                [[40.701463603604, -74.009399414062], [40.705627938205, -74.009399414062], [40.705627938205, -74.00390625], [40.701463603604, -74.00390625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e52431c3ac8d017452beb93453e91b70 = L.polygon(
+                [[40.734770989672, -74.031372070312], [40.738933241136, -74.031372070312], [40.738933241136, -74.02587890625], [40.734770989672, -74.02587890625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_3cabbf6cf33bd6e9881a81b2aa863201 = L.polygon(
+                [[40.909361267023, -73.905029296875], [40.913512576127, -73.905029296875], [40.913512576127, -73.899536132812], [40.909361267023, -73.899536132812]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_1d05f3a9cb3b8903d81f522431c6025d = L.polygon(
+                [[40.693134153308, -73.916015625], [40.697299008636, -73.916015625], [40.697299008636, -73.910522460937], [40.693134153308, -73.910522460937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_fd95a87a334e6094f9aa136bcd29e15b = L.polygon(
+                [[40.884447939035, -73.855590820312], [40.88860081193, -73.855590820312], [40.88860081193, -73.85009765625], [40.884447939035, -73.85009765625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_36e2818e5ec750df898ab9f382a2f869 = L.polygon(
+                [[40.772221877329, -73.932495117187], [40.776381784828, -73.932495117187], [40.776381784828, -73.927001953125], [40.772221877329, -73.927001953125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_12c0f2ef858b78c08f95c9f3752d62b4 = L.polygon(
+                [[40.734770989672, -73.932495117187], [40.738933241136, -73.932495117187], [40.738933241136, -73.927001953125], [40.734770989672, -73.927001953125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7c1f4c3c61d65f667d3beaa551657581 = L.polygon(
+                [[40.718119379753, -74.00390625], [40.722282672831, -74.00390625], [40.722282672831, -73.998413085937], [40.718119379753, -73.998413085937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_8eb110f34c53a527c7a8b0daef5283f5 = L.polygon(
+                [[40.680638025214, -73.910522460937], [40.684803661591, -73.910522460937], [40.684803661591, -73.905029296875], [40.680638025214, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_056d569c930ed8a16933501032deaec3 = L.polygon(
+                [[40.759740592073, -73.965454101562], [40.763901280945, -73.965454101562], [40.763901280945, -73.9599609375], [40.759740592073, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_135674310b7097c8b5e35f32be379c2c = L.polygon(
+                [[40.738933241136, -73.987426757812], [40.743095232181, -73.987426757812], [40.743095232181, -73.98193359375], [40.738933241136, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a9f1df1c595743374cf20d2d3aa20765 = L.polygon(
+                [[40.730608477796, -74.174194335937], [40.734770989672, -74.174194335937], [40.734770989672, -74.168701171875], [40.730608477796, -74.168701171875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e0338f8279e50cd89d08c0920a4850d3 = L.polygon(
+                [[40.809651667488, -74.130249023437], [40.813809230569, -74.130249023437], [40.813809230569, -74.124755859375], [40.809651667488, -74.124755859375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_491970a27b244c626222b7f24194eb06 = L.polygon(
+                [[40.697299008636, -73.899536132812], [40.701463603604, -73.899536132812], [40.701463603604, -73.89404296875], [40.697299008636, -73.89404296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_635985afa8a7e79312cbcb3b5e328bf8 = L.polygon(
+                [[40.847060356071, -73.910522460937], [40.851215574282, -73.910522460937], [40.851215574282, -73.905029296875], [40.847060356071, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7276e96c03448e46999dd5a047accd03 = L.polygon(
+                [[40.680638025214, -73.855590820312], [40.684803661591, -73.855590820312], [40.684803661591, -73.85009765625], [40.680638025214, -73.85009765625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_05ca91d24ef1fed0ae3a549fab4ff7c0 = L.polygon(
+                [[40.684803661591, -73.921508789062], [40.688969037624, -73.921508789062], [40.688969037624, -73.916015625], [40.684803661591, -73.916015625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_d1399d6bf14f21fd78abf757ef801efa = L.polygon(
+                [[40.697299008636, -73.910522460937], [40.701463603604, -73.910522460937], [40.701463603604, -73.905029296875], [40.697299008636, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b1dd40d887309d9840675de7372462b4 = L.polygon(
+                [[40.584756547012, -73.976440429687], [40.588928169693, -73.976440429687], [40.588928169693, -73.970947265625], [40.584756547012, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f13bcf12d30d5829eeea0503ebf9a151 = L.polygon(
+                [[40.734770989672, -73.987426757812], [40.738933241136, -73.987426757812], [40.738933241136, -73.98193359375], [40.734770989672, -73.98193359375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_5d998938f98e87962f07b7946f7f6b08 = L.polygon(
+                [[40.863679665481, -73.921508789062], [40.867833841384, -73.921508789062], [40.867833841384, -73.916015625], [40.863679665481, -73.916015625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_40704c2533e4f71e55f5c8af75581360 = L.polygon(
+                [[40.718119379753, -73.965454101562], [40.722282672831, -73.965454101562], [40.722282672831, -73.9599609375], [40.718119379753, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_6b10557cc4e5ddfa8f43bbb5cefe2df9 = L.polygon(
+                [[40.768061709366, -73.954467773437], [40.772221877329, -73.954467773437], [40.772221877329, -73.948974609375], [40.768061709366, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a166f7620030bdc917501f506d5c8a8b = L.polygon(
+                [[40.747256962804, -73.767700195312], [40.751418432997, -73.767700195312], [40.751418432997, -73.76220703125], [40.747256962804, -73.76220703125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_b1bfcaddf0ef4c317a5c45befd6f9b4c = L.polygon(
+                [[40.738933241136, -74.009399414062], [40.743095232181, -74.009399414062], [40.743095232181, -74.00390625], [40.738933241136, -74.00390625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_8c210acc6ca5b904228e1d0912f9c654 = L.polygon(
+                [[40.759740592073, -74.2236328125], [40.763901280945, -74.2236328125], [40.763901280945, -74.218139648437], [40.759740592073, -74.218139648437]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e9ec653327225554c7522c220c3b9aaa = L.polygon(
+                [[40.801335759792, -73.965454101562], [40.805493843894, -73.965454101562], [40.805493843894, -73.9599609375], [40.801335759792, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_54d4d03d525413fd24c6eb9591b7c02e = L.polygon(
+                [[40.6764721285, -73.745727539062], [40.680638025214, -73.745727539062], [40.680638025214, -73.740234375], [40.6764721285, -73.740234375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_dda0a97a5c3fc01ea64288e3df95ecea = L.polygon(
+                [[40.801335759792, -73.93798828125], [40.805493843894, -73.93798828125], [40.805493843894, -73.932495117187], [40.801335759792, -73.932495117187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_9f17bc284cbffa8c78ff7d83eb8c7cc4 = L.polygon(
+                [[40.747256962804, -73.948974609375], [40.751418432997, -73.948974609375], [40.751418432997, -73.943481445312], [40.747256962804, -73.943481445312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_95a9dc2fa13009f59fe922b2cad26dff = L.polygon(
+                [[40.768061709366, -73.910522460937], [40.772221877329, -73.910522460937], [40.772221877329, -73.905029296875], [40.768061709366, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_fed78920d93fedd62d5e4e66a6ea7c06 = L.polygon(
+                [[40.747256962804, -73.701782226562], [40.751418432997, -73.701782226562], [40.751418432997, -73.6962890625], [40.747256962804, -73.6962890625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_ee392f76cd65ef353f22df97c7a67a27 = L.polygon(
+                [[40.734770989672, -74.06982421875], [40.738933241136, -74.06982421875], [40.738933241136, -74.064331054687], [40.734770989672, -74.064331054687]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_c518610986963128cd2cc42b7e7e3a13 = L.polygon(
+                [[40.6764721285, -74.00390625], [40.680638025214, -74.00390625], [40.680638025214, -73.998413085937], [40.6764721285, -73.998413085937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_f43ca6c8e2825fc79b1117c8f5601cae = L.polygon(
+                [[40.755579642755, -73.921508789062], [40.759740592073, -73.921508789062], [40.759740592073, -73.916015625], [40.755579642755, -73.916015625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_ebbe7e92f6ab26a987dfa246def7dabc = L.polygon(
+                [[40.6764721285, -73.976440429687], [40.680638025214, -73.976440429687], [40.680638025214, -73.970947265625], [40.6764721285, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_a49ba4fb07a1eff7ae11b7eef1bfe3f4 = L.polygon(
+                [[40.726445705514, -73.745727539062], [40.730608477796, -73.745727539062], [40.730608477796, -73.740234375], [40.726445705514, -73.740234375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_cb0cfabf8694bd0fa2bd278553280f35 = L.polygon(
+                [[40.638967343817, -74.02587890625], [40.643135583312, -74.02587890625], [40.643135583312, -74.020385742187], [40.638967343817, -74.020385742187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_503e38c099a5835604a4875f6315b80b = L.polygon(
+                [[40.709792012434, -73.833618164062], [40.713955826286, -73.833618164062], [40.713955826286, -73.828125], [40.709792012434, -73.828125]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_c5895df4b66ebdfb868c5bb6faa25772 = L.polygon(
+                [[40.701463603604, -74.091796875], [40.705627938205, -74.091796875], [40.705627938205, -74.086303710937], [40.701463603604, -74.086303710937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_4042270a8552567ad794b435216b4086 = L.polygon(
+                [[40.747256962804, -73.822631835937], [40.751418432997, -73.822631835937], [40.751418432997, -73.817138671875], [40.747256962804, -73.817138671875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_064b307cc01ab3066b63bdae335817ee = L.polygon(
+                [[40.580584664127, -73.954467773437], [40.584756547012, -73.954467773437], [40.584756547012, -73.948974609375], [40.580584664127, -73.948974609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_86229ad286e7dcdf372048f344eff4ff = L.polygon(
+                [[40.655638740061, -73.927001953125], [40.659805938378, -73.927001953125], [40.659805938378, -73.921508789062], [40.655638740061, -73.921508789062]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_29902073eb210b9a3acd7ab811bb5bfb = L.polygon(
+                [[40.693134153308, -73.970947265625], [40.697299008636, -73.970947265625], [40.697299008636, -73.965454101562], [40.693134153308, -73.965454101562]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_e5a1ad7f9ccf34b43d3785bdb1004ed1 = L.polygon(
+                [[40.705627938205, -73.93798828125], [40.709792012434, -73.93798828125], [40.709792012434, -73.932495117187], [40.705627938205, -73.932495117187]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_60a0ade847aca8832fca766e40747040 = L.polygon(
+                [[40.876141411413, -74.141235351562], [40.880294805528, -74.141235351562], [40.880294805528, -74.1357421875], [40.876141411413, -74.1357421875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7c27b0eb633abf5605ce40cd213411a8 = L.polygon(
+                [[40.697299008636, -73.998413085937], [40.701463603604, -73.998413085937], [40.701463603604, -73.992919921875], [40.697299008636, -73.992919921875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_dd9ba276afd037150d354ecf90b9abf5 = L.polygon(
+                [[40.743095232181, -73.855590820312], [40.747256962804, -73.855590820312], [40.747256962804, -73.85009765625], [40.743095232181, -73.85009765625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_4ef2d111e3a170381d38bcdb656a9817 = L.polygon(
+                [[40.693134153308, -73.965454101562], [40.697299008636, -73.965454101562], [40.697299008636, -73.9599609375], [40.693134153308, -73.9599609375]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_ecdc9ae7369bd30b132a6e37a367f83b = L.polygon(
+                [[40.613952441166, -74.036865234375], [40.618122242255, -74.036865234375], [40.618122242255, -74.031372070312], [40.613952441166, -74.031372070312]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_7572fa8d116bd2f0883fb30feecc2907 = L.polygon(
+                [[40.743095232181, -73.910522460937], [40.747256962804, -73.910522460937], [40.747256962804, -73.905029296875], [40.743095232181, -73.905029296875]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_0ba6a8c6f206befbab25a79d70a8df51 = L.polygon(
+                [[40.684803661591, -73.976440429687], [40.688969037624, -73.976440429687], [40.688969037624, -73.970947265625], [40.684803661591, -73.970947265625]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+    
+            var polygon_66d084c31a167d5be49c665e95bddd42 = L.polygon(
+                [[40.759740592073, -73.828125], [40.763901280945, -73.828125], [40.763901280945, -73.822631835937], [40.759740592073, -73.822631835937]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_f87b36d6c980e60855ef05f742c2ad50);
+        
+</script>
+</html>
